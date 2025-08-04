@@ -1,0 +1,11 @@
+{
+  "id": "block-paste",
+  "name": "Block Paste",
+  "version": "0.5.0",
+  "minAppVersion": "0.15.0",
+  "description": "Automatically adds block quote formatting when pasting multi-line text into block quotes",
+  "author": "Zach Meador",
+  "authorUrl": "http://zachmeador.com",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
